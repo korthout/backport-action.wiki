@@ -1,6 +1,7 @@
 # TODO
 - see whether we want to use worktree or not
-- think about common failure cases and what to do about it
+- improve comments for common failure cases
+  - cherry-pick conflicts
   - backport label that refers to non-existent branch
 - test three way merges
-
+- backport on comment for already merged PRs
