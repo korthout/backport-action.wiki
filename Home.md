@@ -1,4 +1,5 @@
 # TODO
+- description of created PRs should contain closes issue reference
 - see whether we want to use worktree or not
 - improve comments for common failure cases
   - cherry-pick conflicts
